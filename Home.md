@@ -1,4 +1,4 @@
-#Quick guide:
+# Quick guide:
 
 1. Download the latest release | [follow this link](https://github.com/automatikas/AlarmDB-EasyIO/releases/latest)
 
