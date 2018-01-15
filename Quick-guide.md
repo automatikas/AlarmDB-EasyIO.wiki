@@ -1,4 +1,3 @@
-# Quick guide:
 Download the latest release | [follow this link](https://github.com/automatikas/AlarmDB-EasyIO/releases/latest)
 
 Copy `alarmdb` folder via FTP to FS,FG `/sdcard/cpt/plugins/`
