@@ -4,7 +4,7 @@
 
 3. Copy `ajsoAlarmDB` folder to your Sedona kits folders. 
 
-4. Install Sedona kit `1.0.45.xx` on your FG,FS,FW controllers.
+4. Install ajsoAlarmDB Sedona kit `1.0.45.25` or higher on your FG,FS,FW controllers.
 
 OPTIONAL: If you need demo data copy over `easyio.db` database to `/sdcard/` **!IMPORTANT** this will overwrite your database
 
