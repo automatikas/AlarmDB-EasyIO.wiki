@@ -1,3 +1,5 @@
+#Quick guide:
+
 1. Download the latest release | [follow this link](https://github.com/automatikas/AlarmDB-EasyIO/releases/latest)
 
 2. Copy `alarmdb` folder via FTP to FS,FG `/sdcard/cpt/plugins/`
@@ -8,5 +10,5 @@
 
 OPTIONAL: If you need demo data copy over `easyio.db` database to `/sdcard/` **!IMPORTANT** this will overwrite your database
 
-# Full manual: 
+# Manual: 
 Instructions | [follow this link](https://automatikas.gitbooks.io/alarmdb-for-easyio/content/)
